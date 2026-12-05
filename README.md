@@ -58,6 +58,15 @@ The Arduino source code is available here:
 
 This is an experimental prototype. It is not a certified anti-theft security system. Permanent vehicle installation requires secure wiring, battery protection and environmental testing.
 
+
+## Project Images
+
+### Circuit Diagram
+![Circuit Diagram](images/Bike%20Theft%20Alarm%20Circuit%20Diagram.png)
+
+### Arduino Setup
+![Arduino Setup](images/arduino.png)
+
 ## 👨‍💻 Author
 
 **Sanjeev Raj K**
